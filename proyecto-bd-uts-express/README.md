@@ -1,7 +1,7 @@
 # UTS Express — Capa de Base de Datos
-#Integrantes :
-#Angelica Guadalupe Rodriguez Zazueta  
-#Pablo Noé Menera López
+Integrantes :
+Angelica Guadalupe Rodriguez Zazueta  
+Pablo Noé Menera López
 ## Proyecto Integrador — Bases de Datos
 
 UTS Express es un sistema orientado a la gestión de productos, categorías, pedidos, usuarios, métodos de pago e inventario para una cafetería.
